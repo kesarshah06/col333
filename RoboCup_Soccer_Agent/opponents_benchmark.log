@@ -1,0 +1,420 @@
+
+========================= AGENT 1: Cyrus-AlphaBeta-ORE =========================
+-- waiting for 12 brains ....... 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs Opp1_Cyrus(Agent1)  (5-a-side, port 6000)
+
+<<<<<<< Updated upstream
+   wall clock : 35s
+   replay     : 2026-10-26_10-48-35_MyTeam_vs_Opp1_Cyrus.rcg
+   result     : Opp1_Cyrus 0-1 MyTeam   [valid]
+   planning   : MyTeam     1% of 75000ms  worst #5
+   planning   : Opp1_Cyrus  0% of 75000ms  worst #4
+=======
+   wall clock : 40s
+   replay     : 2026-10-26_13-25-00_MyTeam_vs_Opp1_Cyrus.rcg
+   result     : Opp1_Cyrus 0-3 MyTeam   [valid]
+   planning   : MyTeam     1% of 75000ms  worst #4
+   planning   : Opp1_Cyrus  0% of 75000ms  worst #2
+>>>>>>> Stashed changes
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t Opp1_Cyrus)
+
+========================= AGENT 2: CMDragons-AngleSniper =========================
+-- waiting for 12 brains ....... 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs Opp2_CMD(Agent1)  (5-a-side, port 6000)
+
+   wall clock : 40s
+<<<<<<< Updated upstream
+   replay     : 2026-10-26_10-49-21_MyTeam_vs_Opp2_CMD.rcg
+   result     : MyTeam 2-0 Opp2_CMD   [valid]
+   planning   : MyTeam     1% of 75000ms  worst #5
+=======
+   replay     : 2026-10-26_13-25-51_MyTeam_vs_Opp2_CMD.rcg
+   result     : Opp2_CMD 0-3 MyTeam   [valid]
+   planning   : MyTeam     2% of 75000ms  worst #3
+>>>>>>> Stashed changes
+   planning   : Opp2_CMD   0% of 75000ms  worst #5
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t Opp2_CMD)
+
+========================= AGENT 3: WrightEagle-DefNet =========================
+-- waiting for 12 brains ....... 12/12 up
+-- playing ..... done
+   cleaning up
+== MyTeam(Agent1) vs Opp3_WE(Agent1)  (5-a-side, port 6000)
+
+<<<<<<< Updated upstream
+   wall clock : 40s
+   replay     : 2026-10-26_10-50-13_MyTeam_vs_Opp3_WE.rcg
+   result     : Opp3_WE 0-1 MyTeam   [valid]
+   planning   : MyTeam     1% of 75000ms  worst #5
+   planning   : Opp3_WE    0% of 75000ms  worst #2
+=======
+   wall clock : 45s
+   replay     : 2026-10-26_13-26-42_MyTeam_vs_Opp3_WE.rcg
+   result     : MyTeam 1-0 Opp3_WE   [valid]
+   planning   : MyTeam     4% of 75000ms  worst #5
+   planning   : Opp3_WE    0% of 75000ms  worst #5
+>>>>>>> Stashed changes
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t Opp3_WE)
+
+========================= AGENT 4: SBSP-DiamondMaster =========================
+-- waiting for 12 brains ....... 12/12 up
+-- playing ... done
+   cleaning up
+== MyTeam(Agent1) vs Opp4_SBSP(Agent1)  (5-a-side, port 6000)
+
+   wall clock : 40s
+<<<<<<< Updated upstream
+   replay     : 2026-10-26_10-51-04_MyTeam_vs_Opp4_SBSP.rcg
+   result     : Opp4_SBSP 0-3 MyTeam   [valid]
+   planning   : MyTeam     1% of 75000ms  worst #3
+=======
+   replay     : 2026-10-26_13-27-38_MyTeam_vs_Opp4_SBSP.rcg
+   result     : MyTeam 4-0 Opp4_SBSP   [valid]
+   planning   : MyTeam     2% of 75000ms  worst #5
+>>>>>>> Stashed changes
+   planning   : Opp4_SBSP  0% of 75000ms  worst #3
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t Opp4_SBSP)
+
+========================= AGENT 5: Expectimax-Tactical =========================
+-- waiting for 12 brains ....... 12/12 up
+<<<<<<< Updated upstream
+-- playing ... done
+=======
+-- playing .... done
+>>>>>>> Stashed changes
+   cleaning up
+== MyTeam(Agent1) vs Opp5_Expec(Agent1)  (5-a-side, port 6000)
+
+   wall clock : 40s
+<<<<<<< Updated upstream
+   replay     : 2026-10-26_10-51-55_MyTeam_vs_Opp5_Expec.rcg
+   result     : MyTeam 3-0 Opp5_Expec   [valid]
+=======
+   replay     : 2026-10-26_13-28-30_MyTeam_vs_Opp5_Expec.rcg
+   result     : Opp5_Expec 0-1 MyTeam   [valid]
+>>>>>>> Stashed changes
+   planning   : MyTeam     1% of 75000ms  worst #5
+   planning   : Opp5_Expec  0% of 75000ms  worst #4
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t Opp5_Expec)
+
+========================= AGENT 6: Gliders-FastBreak =========================
+-- waiting for 12 brains ....... 12/12 up
+-- playing ... done
+   cleaning up
+== MyTeam(Agent1) vs Opp6_Glide(Agent1)  (5-a-side, port 6000)
+
+   wall clock : 40s
+<<<<<<< Updated upstream
+   replay     : 2026-10-26_10-52-47_MyTeam_vs_Opp6_Glide.rcg
+   result     : MyTeam 0-0 Opp6_Glide   [valid]
+   planning   : MyTeam     1% of 75000ms  worst #3
+   planning   : Opp6_Glide  0% of 75000ms  worst #5
+=======
+   replay     : 2026-10-26_13-29-21_MyTeam_vs_Opp6_Glide.rcg
+   result     : Opp6_Glide 0-1 MyTeam   [valid]
+   planning   : MyTeam     1% of 75000ms  worst #4
+   planning   : Opp6_Glide  0% of 75000ms  worst #4
+>>>>>>> Stashed changes
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t Opp6_Glide)
+
+========================= AGENT 7: CoverShadow-Interceptor =========================
+-- waiting for 12 brains ....... 12/12 up
+<<<<<<< Updated upstream
+-- playing ... done
+=======
+-- playing .... done
+>>>>>>> Stashed changes
+   cleaning up
+== MyTeam(Agent1) vs Opp7_CS(Agent1)  (5-a-side, port 6000)
+
+   wall clock : 40s
+<<<<<<< Updated upstream
+   replay     : 2026-10-26_10-53-38_MyTeam_vs_Opp7_CS.rcg
+   result     : MyTeam 3-0 Opp7_CS   [valid]
+   planning   : MyTeam     1% of 75000ms  worst #4
+   planning   : Opp7_CS    0% of 75000ms  worst #4
+=======
+   replay     : 2026-10-26_13-30-13_MyTeam_vs_Opp7_CS.rcg
+   result     : MyTeam 2-0 Opp7_CS   [valid]
+   planning   : MyTeam     1% of 75000ms  worst #5
+   planning   : Opp7_CS    0% of 75000ms  worst #5
+>>>>>>> Stashed changes
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t Opp7_CS)
+
+========================= AGENT 8: Voronoi-Territorial =========================
+-- waiting for 12 brains ....... 12/12 up
+<<<<<<< Updated upstream
+-- playing ... done
+=======
+-- playing .... done
+>>>>>>> Stashed changes
+   cleaning up
+== MyTeam(Agent1) vs Opp8_Voro(Agent1)  (5-a-side, port 6000)
+
+   wall clock : 40s
+<<<<<<< Updated upstream
+   replay     : 2026-10-26_10-54-29_MyTeam_vs_Opp8_Voro.rcg
+   result     : Opp8_Voro 0-5 MyTeam   [valid]
+   planning   : MyTeam     0% of 75000ms  worst #5
+   planning   : Opp8_Voro  0% of 75000ms  worst #3
+=======
+   replay     : 2026-10-26_13-31-04_MyTeam_vs_Opp8_Voro.rcg
+   result     : Opp8_Voro 0-4 MyTeam   [valid]
+   planning   : MyTeam     1% of 75000ms  worst #5
+   planning   : Opp8_Voro  0% of 75000ms  worst #5
+>>>>>>> Stashed changes
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t Opp8_Voro)
+
+========================= AGENT 9: TikiTaka-Possession =========================
+-- waiting for 12 brains ....... 12/12 up
+<<<<<<< Updated upstream
+-- playing ... done
+=======
+-- playing .... done
+>>>>>>> Stashed changes
+   cleaning up
+== MyTeam(Agent1) vs Opp9_Tiki(Agent1)  (5-a-side, port 6000)
+
+   wall clock : 40s
+<<<<<<< Updated upstream
+   replay     : 2026-10-26_10-55-21_MyTeam_vs_Opp9_Tiki.rcg
+   result     : Opp9_Tiki 0-1 MyTeam   [valid]
+   planning   : MyTeam     1% of 75000ms  worst #4
+   planning   : Opp9_Tiki  0% of 75000ms  worst #3
+=======
+   replay     : 2026-10-26_13-31-55_MyTeam_vs_Opp9_Tiki.rcg
+   result     : MyTeam 9-0 Opp9_Tiki   [valid]
+   planning   : MyTeam     1% of 75000ms  worst #4
+   planning   : Opp9_Tiki  0% of 75000ms  worst #5
+>>>>>>> Stashed changes
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t Opp9_Tiki)
+
+========================= AGENT 10: Apex-Ensemble =========================
+-- waiting for 12 brains ....... 12/12 up
+-- playing ... done
+   cleaning up
+== MyTeam(Agent1) vs Opp10_Apex(Agent1)  (5-a-side, port 6000)
+
+   wall clock : 40s
+<<<<<<< Updated upstream
+   replay     : 2026-10-26_10-56-12_MyTeam_vs_Opp10_Apex.rcg
+   result     : MyTeam 2-0 Opp10_Apex   [valid]
+   planning   : MyTeam     1% of 75000ms  worst #5
+   planning   : Opp10_Apex  0% of 75000ms  worst #4
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t Opp10_Apex)
+=======
+   replay     : 2026-10-26_13-32-47_MyTeam_vs_Opp10_Apex.rcg
+   result     : Opp10_Apex 0-1 MyTeam   [valid]
+   planning   : MyTeam     1% of 75000ms  worst #3
+   planning   : Opp10_Apex  0% of 75000ms  worst #5
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t Opp10_Apex)
+
+========================= AGENT 11: Cyrus2D-ActionChain-IDDFS =========================
+-- waiting for 12 brains ....... 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs Opp11_CyrusSOTA(Agent1)  (5-a-side, port 6000)
+
+   wall clock : 40s
+   replay     : 2026-10-26_13-33-38_MyTeam_vs_Opp11_CyrusSOTA.rcg
+   result     : MyTeam 0-0 Opp11_CyrusSOTA   [valid]
+   planning   : MyTeam     1% of 75000ms  worst #2
+   planning   : Opp11_CyrusSOTA  1% of 75000ms  worst #4
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t Opp11_CyrusSOTA)
+
+========================= AGENT 12: MCTS-UCT-PlayoutEngine =========================
+-- waiting for 12 brains ....... 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs Opp12_MCTS(Agent1)  (5-a-side, port 6000)
+
+   wall clock : 40s
+   replay     : 2026-10-26_13-34-29_MyTeam_vs_Opp12_MCTS.rcg
+   result     : Opp12_MCTS 0-0 MyTeam   [valid]
+   planning   : MyTeam     1% of 75000ms  worst #5
+   planning   : Opp12_MCTS  1% of 75000ms  worst #3
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t Opp12_MCTS)
+
+========================= AGENT 13: WrightEagle-MAXQ-DefNet =========================
+-- waiting for 12 brains ....... 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs Opp13_MAXQ(Agent1)  (5-a-side, port 6000)
+
+   wall clock : 40s
+   replay     : 2026-10-26_13-35-21_MyTeam_vs_Opp13_MAXQ.rcg
+   result     : Opp13_MAXQ 1-1 MyTeam   [valid]
+   planning   : MyTeam     1% of 75000ms  worst #5
+   planning   : Opp13_MAXQ  0% of 75000ms  worst #4
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t Opp13_MAXQ)
+
+========================= AGENT 14: FCPortugal-SBSP-Delaunay =========================
+-- waiting for 12 brains ....... 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs Opp14_Delaunay(Agent1)  (5-a-side, port 6000)
+
+   wall clock : 45s
+   replay     : 2026-10-26_13-36-12_MyTeam_vs_Opp14_Delaunay.rcg
+   result     : MyTeam 0-0 Opp14_Delaunay   [valid]
+   planning   : MyTeam     2% of 75000ms  worst #5
+   planning   : Opp14_Delaunay  0% of 75000ms  worst #5
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t Opp14_Delaunay)
+
+========================= AGENT 15: Expectimax-StochasticPress =========================
+-- waiting for 12 brains ....... 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs Opp15_Expec3(Agent1)  (5-a-side, port 6000)
+
+   wall clock : 40s
+   replay     : 2026-10-26_13-37-08_MyTeam_vs_Opp15_Expec3.rcg
+   result     : Opp15_Expec3 0-0 MyTeam   [valid]
+   planning   : MyTeam     2% of 75000ms  worst #5
+   planning   : Opp15_Expec3  0% of 75000ms  worst #5
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t Opp15_Expec3)
+
+========================= AGENT 16: Gliders2D-VoronoiBlitz =========================
+-- waiting for 12 brains ....... 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs Opp16_Voronoi(Agent1)  (5-a-side, port 6000)
+
+   wall clock : 40s
+   replay     : 2026-10-26_13-38-00_MyTeam_vs_Opp16_Voronoi.rcg
+   result     : MyTeam 1-0 Opp16_Voronoi   [valid]
+   planning   : MyTeam     1% of 75000ms  worst #5
+   planning   : Opp16_Voronoi  0% of 75000ms  worst #4
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t Opp16_Voronoi)
+
+========================= AGENT 17: CoverShadow-NegamaxPVS =========================
+-- waiting for 12 brains ....... 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs Opp17_PVS(Agent1)  (5-a-side, port 6000)
+
+   wall clock : 40s
+   replay     : 2026-10-26_13-38-51_MyTeam_vs_Opp17_PVS.rcg
+   result     : MyTeam 0-0 Opp17_PVS   [valid]
+   planning   : MyTeam     1% of 75000ms  worst #4
+   planning   : Opp17_PVS  0% of 75000ms  worst #4
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t Opp17_PVS)
+
+========================= AGENT 18: PotentialField-HarmonicSwarm =========================
+-- waiting for 12 brains ....... 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs Opp18_APF(Agent1)  (5-a-side, port 6000)
+
+   wall clock : 40s
+   replay     : 2026-10-26_13-39-42_MyTeam_vs_Opp18_APF.rcg
+   result     : Opp18_APF 0-0 MyTeam   [valid]
+   planning   : MyTeam     2% of 75000ms  worst #4
+   planning   : Opp18_APF  0% of 75000ms  worst #3
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t Opp18_APF)
+
+========================= AGENT 19: Guardiola-JuegoDePosicion =========================
+-- waiting for 12 brains ........ 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs Opp19_JDP(Agent1)  (5-a-side, port 6000)
+
+   wall clock : 40s
+   replay     : 2026-10-26_13-40-34_MyTeam_vs_Opp19_JDP.rcg
+   result     : Opp19_JDP 0-0 MyTeam   [valid]
+   planning   : MyTeam     0% of 75000ms  worst #4
+   planning   : Opp19_JDP  0% of 75000ms  worst #3
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t Opp19_JDP)
+
+========================= AGENT 20: Apex-Grandmaster-Hybrid =========================
+-- waiting for 12 brains .............................. 7/12 up
+   only 7/12 brains came up - the match would be invalid
+---- MyTeam ----
+pmservice - INFO - Starting server
+pmservice - INFO - received register request from team_name: MyTeam unum: 4 agent_type: 0
+pmservice - INFO - Number of connections 1
+agent4_1 - INFO - SamplePlayerAgent created
+agent4_1 - INFO - student agent: Agent1
+pmservice - INFO - Starting server on port 56959
+Started start.sh process with PID: 33415 with team name args=Namespace(team_name='MyTeam', rpc_port='50051', debug=False, use_random_rpc_port=False, use_random_name=False, use_different_rpc_port=True, server_host='localhost', server_port='6000', auto_close_rpc_server=False, player=True, coach=False, goalie=False, disable_log_file=False, log_dir='/Users/preksharathal/Documents/COL333_ASS_3/RoboCup_Soccer_Agent/runlogs/2026-10-26_13-41-26_MyTeam_vs_Opp20_Grandmaster_MyTeam') and rpc port 56959
+Using random port: 56970
+Started server.py process with PID: 33461
+pmservice - INFO - Starting server
+pmservice - INFO - received register request from team_name: MyTeam unum: 5 agent_type: 0
+pmservice - INFO - Number of connections 1
+agent5_1 - INFO - SamplePlayerAgent created
+agent5_1 - INFO - student agent: Agent1
+pmservice - INFO - Starting server on port 56970
+Started start.sh process with PID: 33462 with team name args=Namespace(team_name='MyTeam', rpc_port='50051', debug=False, use_random_rpc_port=False, use_random_name=False, use_different_rpc_port=True, server_host='localhost', server_port='6000', auto_close_rpc_server=False, player=False, coach=True, goalie=False, disable_log_file=False, log_dir='/Users/preksharathal/Documents/COL333_ASS_3/RoboCup_Soccer_Agent/runlogs/2026-10-26_13-41-26_MyTeam_vs_Opp20_Grandmaster_MyTeam') and rpc port 56970
+Monitoring processes...
+pmservice - INFO - received register request from team_name: MyTeam unum: 12 agent_type: 1
+pmservice - INFO - Number of connections 1
+agent12_1 - INFO - SampleCoachAgent created
+---- Opp20_Grandmaster ----
+Using random port: 56951
+Started server.py process with PID: 33243
+pmservice - INFO - Starting server
+pmservice - INFO - Starting server on port 56951
+Started start.sh process with PID: 33244 with team name args=Namespace(team_name='Opp20_Grandmaster', rpc_port='50051', debug=False, use_random_rpc_port=False, use_random_name=False, use_different_rpc_port=True, server_host='localhost', server_port='6000', auto_close_rpc_server=False, player=True, coach=False, goalie=False, disable_log_file=False, log_dir='/Users/preksharathal/Documents/COL333_ASS_3/RoboCup_Soccer_Agent/runlogs/2026-10-26_13-41-26_MyTeam_vs_Opp20_Grandmaster_Opp20_Grandmaster') and rpc port 56951
+Using random port: 56958
+Started server.py process with PID: 33411
+pmservice - INFO - Starting server
+pmservice - INFO - Starting server on port 56958
+Started start.sh process with PID: 33412 with team name args=Namespace(team_name='Opp20_Grandmaster', rpc_port='50051', debug=False, use_random_rpc_port=False, use_random_name=False, use_different_rpc_port=True, server_host='localhost', server_port='6000', auto_close_rpc_server=False, player=True, coach=False, goalie=False, disable_log_file=False, log_dir='/Users/preksharathal/Documents/COL333_ASS_3/RoboCup_Soccer_Agent/runlogs/2026-10-26_13-41-26_MyTeam_vs_Opp20_Grandmaster_Opp20_Grandmaster') and rpc port 56958
+Using random port: 56969
+Started server.py process with PID: 33459
+pmservice - INFO - Starting server
+pmservice - INFO - Starting server on port 56969
+Started start.sh process with PID: 33460 with team name args=Namespace(team_name='Opp20_Grandmaster', rpc_port='50051', debug=False, use_random_rpc_port=False, use_random_name=False, use_different_rpc_port=True, server_host='localhost', server_port='6000', auto_close_rpc_server=False, player=False, coach=True, goalie=False, disable_log_file=False, log_dir='/Users/preksharathal/Documents/COL333_ASS_3/RoboCup_Soccer_Agent/runlogs/2026-10-26_13-41-26_MyTeam_vs_Opp20_Grandmaster_Opp20_Grandmaster') and rpc port 56969
+Monitoring processes...
+pmservice - INFO - received register request from team_name:  unum: 12 agent_type: 1
+pmservice - INFO - Number of connections 1
+agent12_1 - INFO - SampleCoachAgent created
+agents has been exited.
+   cleaning up
+== MyTeam(Agent1) vs Opp20_Grandmaster(Agent1)  (5-a-side, port 6000)
+>>>>>>> Stashed changes

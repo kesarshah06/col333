@@ -1,0 +1,34 @@
+agent_id,agent_name,my_score,opp_score,outcome,status
+<<<<<<< Updated upstream
+1,Cyrus-AlphaBeta-ORE,1,0,win,valid
+2,CMDragons-AngleSniper,2,0,win,valid
+3,WrightEagle-DefNet,1,0,win,valid
+4,SBSP-DiamondMaster,3,0,win,valid
+5,Expectimax-Tactical,3,0,win,valid
+6,Gliders-FastBreak,0,0,draw,valid
+7,CoverShadow-Interceptor,3,0,win,valid
+8,Voronoi-Territorial,0,0,draw,valid
+9,TikiTaka-Possession,1,0,win,valid
+10,Apex-Ensemble,2,0,win,valid
+=======
+1,Cyrus-AlphaBeta-ORE,3,0,win,valid
+2,CMDragons-AngleSniper,3,0,win,valid
+3,WrightEagle-DefNet,1,0,win,valid
+4,SBSP-DiamondMaster,4,0,win,valid
+5,Expectimax-Tactical,1,0,win,valid
+6,Gliders-FastBreak,1,0,win,valid
+7,CoverShadow-Interceptor,2,0,win,valid
+8,Voronoi-Territorial,4,0,win,valid
+9,TikiTaka-Possession,9,0,win,valid
+10,Apex-Ensemble,1,0,win,valid
+11,Cyrus2D-ActionChain-IDDFS,0,0,draw,valid
+12,MCTS-UCT-PlayoutEngine,0,0,draw,valid
+13,WrightEagle-MAXQ-DefNet,1,1,draw,valid
+14,FCPortugal-SBSP-Delaunay,0,0,draw,valid
+15,Expectimax-StochasticPress,0,0,draw,valid
+16,Gliders2D-VoronoiBlitz,1,0,win,valid
+17,CoverShadow-NegamaxPVS,0,0,draw,valid
+18,PotentialField-HarmonicSwarm,0,0,draw,valid
+19,Guardiola-JuegoDePosicion,0,0,draw,valid
+20,Apex-Grandmaster-Hybrid,0,0,error,error
+>>>>>>> Stashed changes

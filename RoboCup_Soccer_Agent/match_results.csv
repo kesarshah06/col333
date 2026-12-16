@@ -1,0 +1,16 @@
+match,myteam_score,full_score,result,status
+1,0,1,loss,valid
+2,0,2,loss,valid
+3,1,1,draw,valid
+4,0,2,loss,valid
+5,0,2,loss,valid
+6,0,1,loss,valid
+7,0,1,loss,valid
+8,1,2,loss,valid
+9,1,0,win,valid
+10,0,2,loss,valid
+11,0,3,loss,valid
+12,1,0,win,valid
+13,0,0,draw,valid
+14,0,1,loss,valid
+15,2,1,win,valid

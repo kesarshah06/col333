@@ -1,0 +1,127 @@
+Kesar Shah (2024CS10132), Preksha Rathal (2024CS50987)
+
+COL333 Assignment 3 - RoboCup 5-a-side agent (class Agent1 in agent.py)
+
+1. Formulation (AIMA Ch. 5)
+Football is a two-player zero-sum game: our team (MAX) against the
+opponent team (MIN). It has a strict time limit (at most 1 s per
+decision, 75 s of CPU per match), so the full game tree, of size
+O(b^m) with m = 1500 cycles, can never be searched. As in the lecture,
+we treat it as a contingency problem: the opponent's reply is not known
+in advance, so we need a policy that prescribes an action in every
+state s. The state is fully observable (full state is on). Outcomes are
+stochastic, because a pass or dribble succeeds only with some
+probability, so we use chance nodes and expected utility rather than a
+strict minimum. Our four field players are agents with the same scalar
+utility, so they cooperate.
+
+2. On ball: depth-limited Expectimax (H-Minimax with chance nodes)
+The player that can kick the ball searches a tree of one ply for MAX,
+followed by MIN's reply and a chance node:
+
+  MAX node   V(s) = max_{a in Actions(s)} V(Result(s, a))
+  MIN node   MIN's reply: the earliest opponent (or keeper) able to
+             reach the simulated ball path of action a
+  Chance     V(s) = sum_{s'} P(s'|s) V(s')
+             = P_succ * V(s_success) + (1 - P_succ) * V(s_lost)
+  Cutoff     at depth d = 1 (d = 2 for the best passes) the state is
+             scored by Eval(s) instead of a terminal utility.
+
+Actions(s), sampled to keep the branching factor b small:
+  * shoot   - 13 aim points across the goal mouth;
+  * pass    - to each onside teammate's feet and to lead points
+              (Tools.points_around, r = 3 and 6, n = 8), each at 3 paces;
+  * dribble - 7 directions around the goal direction x 2 lengths;
+  * hold, and clear (only in our own third).
+That gives b of roughly 100-250 at the root. The sampling granularity
+was chosen to stay well inside a 25 ms budget per decision, taken from
+agent.budget.
+
+MIN's reply: we roll the ball forward with the real physics (decay
+0.94, speed cap 3.0) and compute, for every opponent, the first cycle t
+at which he can reach the ball path (players move at player_speed_max).
+The minimum over opponents is MIN's best reply.
+
+Chance node: the timing margin m = t_opp - t_us gives
+P_succ = sigmoid(k (m - c)), so the chance node is the weighted average
+of the two outcomes. A goal is a terminal node with known utility
+GOAL_V = 6.
+
+Evaluation function, a weighted linear sum of features:
+  Eval(s) = w1 f1(s) + w2 f2(s) + w3 f3(s) - penalties
+  f1 = progress x / half-length          (w1 = W_X     = 2.6)
+  f2 = shot quality from that point      (w2 = W_SHOT  = 2.2)
+  f3 = free space to nearest opponent    (w3 = W_SPACE = 0.35)
+  penalties for the touchline and for keeping the ball in our own box.
+A turnover state s_lost is scored by where possession is lost (worse
+the closer it is to our goal, extra penalty in our box).
+
+Second ply for passes ("deeper search before applying the heuristic
+improves action selection"): for the best pass candidates, the
+receiver's own shooting value is backed up and the leaf takes
+max(Eval, shot value).
+
+Shot node: P(goal) is calibrated on our own replays. The keeper slack
+is g = max_t (t - (|keeper - ball_t| - reach)), and f is the same
+quantity for the field defenders:
+  P(goal) = sigmoid(-1.5 (g - 2.2)) * sigmoid(-2 (f + 0.5)).
+The backed-up value of the root is the action with the highest
+expected utility. In addition we always shoot when P(goal) > 0.30, and
+under pressure in our own third only near-certain forward passes are
+allowed (otherwise we clear).
+
+Alpha-beta: with a tree of one ply for MAX and the MIN reply computed in
+closed form (earliest interceptor), there is nothing for alpha-beta to
+prune. An earlier version used deeper alpha-beta with move ordering;
+at the depth affordable within 1 s, the extra plies gave no gain. MCTS
+(UCB1 selection, rollouts) was not used, because a 1 s decision with no
+forward simulator of the opponent leaves too few rollouts to give
+reliable statistics.
+
+3. Off ball: shared role assignment (players with the same utility)
+Every player computes the same joint assignment from the same full
+state, so the team coordinates with no communication.
+  * Ball winning: the fastest of us to a loose ball intercepts (the
+    second fastest also goes when the race is close).
+  * Attack: support spots are sampled with Tools.points_around around
+    the formation slot (Tools.home_position) and around the ball, plus
+    "box runner" spots on the offside line. Each spot gets a linear
+    score: passing-lane clearance, space, forward progress, shot
+    quality, spacing from teammates. The rearmost player stays back as
+    a safety.
+  * Defence: goal-side man-marking, our answer to MIN's strongest
+    plans (through balls and solo dribbles):
+      - Each attacker q gets a marking point on the line from q to the
+        part of our goal he threatens, tilted 25% toward the ball, at
+        1.2-3 m. The marker is always between his man and our goal.
+      - The ball carrier's marker contains him head-on: he gets
+        goal-side, holds a point 1.3 m (1.0 m near our box) in front of
+        the ball, faces it, and tackles when tackle_probability >= 0.6
+        (0.45 near our box).
+      - An attacker far upfield and away from the ball is left free;
+        that player becomes a cover / sweeper instead.
+      - Marker-to-attacker pairing: exhaustive min-cost assignment over
+        all permutations (4! = 24). Cost = running distance + a detour
+        penalty for starting on the wrong side of the man - a bonus for
+        keeping last cycle's pairing (stops players swapping back and
+        forth).
+      - Professional fouls in midfield only (never in our box), and only
+        by a player with no yellow card.
+
+4. Method and results
+We tuned the evaluation weights and model constants empirically, using
+replay (.rcg) analysis: where possession was won and lost, how goals
+were conceded, and how well P(goal) matched real outcomes. Variants
+were compared over batches of 20-60 matches against FULL.
+  * Starting code: about 2 wins in 120 matches, ~4 goals conceded per
+    match.
+  * Expectimax on ball + press/cover/mark/sweep roles with an offside
+    line: ~1 win in 130 matches; 0.4 scored, 2.0-2.4 conceded per
+    match. Replays showed MIN's runners and dribblers getting
+    goal-side of our defenders.
+  * Final agent (goal-side man-marking): 11 wins, 11 draws and 37
+    losses in 59 matches against FULL (about 19% wins); 0.41 scored,
+    1.17 conceded per match.
+Ideas we tried that did not help: low block, shooting more often,
+rest defence, loose-ball tackles, a dedicated striker, and pressing
+with the goal-side player.

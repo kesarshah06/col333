@@ -1,0 +1,210 @@
+
+==================== MATCH 1 ====================
+-- waiting for 12 brains ....... 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs FULL(full)  (5-a-side, port 6000)
+
+   wall clock : 40s
+   replay     : 2026-10-29_13-07-31_MyTeam_vs_FULL.rcg
+   result     : FULL 1-0 MyTeam   [valid]
+   planning   : MyTeam     1% of 75000ms  worst #5
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t FULL)
+
+==================== MATCH 2 ====================
+-- waiting for 12 brains ....... 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs FULL(full)  (5-a-side, port 6000)
+
+   wall clock : 40s
+   replay     : 2026-10-29_13-08-22_MyTeam_vs_FULL.rcg
+   result     : MyTeam 0-2 FULL   [valid]
+   planning   : MyTeam     0% of 75000ms  worst #5
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t FULL)
+
+==================== MATCH 3 ====================
+-- waiting for 12 brains ....... 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs FULL(full)  (5-a-side, port 6000)
+
+   wall clock : 40s
+   replay     : 2026-10-29_13-09-14_MyTeam_vs_FULL.rcg
+   result     : MyTeam 1-1 FULL   [valid]
+   planning   : MyTeam     0% of 75000ms  worst #4
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t FULL)
+
+==================== MATCH 4 ====================
+-- waiting for 12 brains ....... 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs FULL(full)  (5-a-side, port 6000)
+
+   wall clock : 40s
+   replay     : 2026-10-29_13-10-05_MyTeam_vs_FULL.rcg
+   result     : MyTeam 0-2 FULL   [valid]
+   planning   : MyTeam     0% of 75000ms  worst #5
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t FULL)
+
+==================== MATCH 5 ====================
+-- waiting for 12 brains ....... 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs FULL(full)  (5-a-side, port 6000)
+
+   wall clock : 40s
+   replay     : 2026-10-29_13-10-56_MyTeam_vs_FULL.rcg
+   result     : MyTeam 0-2 FULL   [valid]
+   planning   : MyTeam     0% of 75000ms  worst #5
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t FULL)
+
+==================== MATCH 6 ====================
+-- waiting for 12 brains ....... 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs FULL(full)  (5-a-side, port 6000)
+
+   wall clock : 40s
+   replay     : 2026-10-29_13-11-48_MyTeam_vs_FULL.rcg
+   result     : MyTeam 0-1 FULL   [valid]
+   planning   : MyTeam     0% of 75000ms  worst #5
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t FULL)
+
+==================== MATCH 7 ====================
+-- waiting for 12 brains ....... 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs FULL(full)  (5-a-side, port 6000)
+
+   wall clock : 40s
+   replay     : 2026-10-29_13-12-39_MyTeam_vs_FULL.rcg
+   result     : FULL 1-0 MyTeam   [valid]
+   planning   : MyTeam     0% of 75000ms  worst #5
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t FULL)
+
+==================== MATCH 8 ====================
+-- waiting for 12 brains ....... 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs FULL(full)  (5-a-side, port 6000)
+
+   wall clock : 40s
+   replay     : 2026-10-29_13-13-30_MyTeam_vs_FULL.rcg
+   result     : MyTeam 1-2 FULL   [valid]
+   planning   : MyTeam     0% of 75000ms  worst #5
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t FULL)
+
+==================== MATCH 9 ====================
+-- waiting for 12 brains ........ 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs FULL(full)  (5-a-side, port 6000)
+
+   wall clock : 40s
+   replay     : 2026-10-29_13-14-22_MyTeam_vs_FULL.rcg
+   result     : MyTeam 1-0 FULL   [valid]
+   planning   : MyTeam     0% of 75000ms  worst #3
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t FULL)
+
+==================== MATCH 10 ====================
+-- waiting for 12 brains ........ 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs FULL(full)  (5-a-side, port 6000)
+
+   wall clock : 40s
+   replay     : 2026-10-29_13-15-14_MyTeam_vs_FULL.rcg
+   result     : FULL 2-0 MyTeam   [valid]
+   planning   : MyTeam     0% of 75000ms  worst #4
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t FULL)
+
+==================== MATCH 11 ====================
+-- waiting for 12 brains ....... 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs FULL(full)  (5-a-side, port 6000)
+
+   wall clock : 40s
+   replay     : 2026-10-29_13-16-06_MyTeam_vs_FULL.rcg
+   result     : FULL 3-0 MyTeam   [valid]
+   planning   : MyTeam     0% of 75000ms  worst #4
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t FULL)
+
+==================== MATCH 12 ====================
+-- waiting for 12 brains ....... 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs FULL(full)  (5-a-side, port 6000)
+
+   wall clock : 40s
+   replay     : 2026-10-29_13-16-58_MyTeam_vs_FULL.rcg
+   result     : MyTeam 1-0 FULL   [valid]
+   planning   : MyTeam     1% of 75000ms  worst #4
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t FULL)
+
+==================== MATCH 13 ====================
+-- waiting for 12 brains ....... 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs FULL(full)  (5-a-side, port 6000)
+
+   wall clock : 40s
+   replay     : 2026-10-29_13-17-49_MyTeam_vs_FULL.rcg
+   result     : FULL 0-0 MyTeam   [valid]
+   planning   : MyTeam     1% of 75000ms  worst #5
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t FULL)
+
+==================== MATCH 14 ====================
+-- waiting for 12 brains ....... 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs FULL(full)  (5-a-side, port 6000)
+
+   wall clock : 40s
+   replay     : 2026-10-29_13-18-40_MyTeam_vs_FULL.rcg
+   result     : MyTeam 0-1 FULL   [valid]
+   planning   : MyTeam     1% of 75000ms  worst #3
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t FULL)
+
+==================== MATCH 15 ====================
+-- waiting for 12 brains ....... 12/12 up
+-- playing .... done
+   cleaning up
+== MyTeam(Agent1) vs FULL(full)  (5-a-side, port 6000)
+
+   wall clock : 40s
+   replay     : 2026-10-29_13-19-32_MyTeam_vs_FULL.rcg
+   result     : MyTeam 2-1 FULL   [valid]
+   planning   : MyTeam     0% of 75000ms  worst #3
+
+   watch it   : python3 a3.py watch
+   why        : python3 a3.py why -t MyTeam   (or -t FULL)
